@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Day 2: Text Formatting and Links</title>
+</head>
+<body>
+
+  <!-- Bold, Italic, Underline -->
+  <!-- <strong> and <em> are semantic: they indicate importance/emphasis for accessibility.
+       <b> and <i> are purely visual.
+       <u> underlines text; use sparingly since underlined text is often perceived as a link. -->
+  <h2>Formatting examples</h2>
+  <p>Normal text, <b>bold with &lt;b&gt;</b>, <strong>bold with &lt;strong&gt;</strong></p>
+  <p>Normal text, <i>italic with &lt;i&gt;</i>, <em>italic with &lt;em&gt;</em></p>
+  <p>Underlined text using &lt;u&gt;: <u>this is underlined</u></p>
+
+  <hr>
+
+  <!-- Lists -->
+  <!-- <ul> creates a bulleted (unordered) list.
+       <ol> creates a numbered (ordered) list.
+       Each list item must be inside <li>.
+       Lists can be nested for sub-steps or categories. -->
+  <h2>Lists</h2>
+
+  <h3>Unordered list (&lt;ul&gt;)</h3>
+  <ul>
+    <li>Apples</li>
+    <li>Bananas</li>
+    <li>Cherries</li>
+  </ul>
+
+  <h3>Ordered list (&lt;ol&gt;)</h3>
+  <ol>
+    <li>Wake up</li>
+    <li>Brush teeth</li>
+    <li>
+      Make breakfast
+      <!-- Example of a nested list -->
+      <ul>
+        <li>Boil water</li>
+        <li>Toast bread</li>
+      </ul>
+    </li>
+  </ol>
+
+  <hr>
+
+  <!-- Anchor tags and links -->
+  <!-- <a> creates a hyperlink.
+       href specifies the destination.
+       target="_blank" opens in a new tab (add rel="noopener noreferrer" for security).
+       Internal link: href="#id" jumps to an element with that id.
+       Relative link: href="page.html" points to a file in the same project.
+       Special links: mailto: opens email, tel: initiates a phone call. -->
+  <h2>Links (anchor tags)</h2>
+  <p>
+    External link (opens in a new tab): 
+    <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google</a>
+  </p>
+
+  <p>
+    Internal link (jump to a section in this page):
+    <a href="#article-section">Go to the Article Section</a>
+  </p>
+
+  <p>
+    Relative link (to another file in the same project): 
+    <a href="page2.html">Open page2.html</a>
+  </p>
+
+  <p>
+    Special links:
+    <a href="mailto:teacher@example.com">Send email</a> ·
+    <a href="tel:+1234567890">Call</a>
+  </p>
+
+  <hr>
+
+  <!-- Horizontal rule -->
+  <!-- <hr> represents a thematic break between content sections. -->
+  <h2>Horizontal rule</h2>
+  <p>Text above the rule.</p>
+  <hr>
+  <p>Text below the rule.</p>
+
+  <hr>
+
+  <!-- Practical: Article layout -->
+  <!-- Combine headings, paragraphs, lists, links, and <hr> to make a readable article.
+       You can use semantic tags like <article>, <nav>, <section>, <aside>, <footer>.
+       id attributes allow internal linking to sections. -->
+  <article>
+    <header>
+      <h1>My First Article</h1>
+      <p>
+        By <strong>Instructor Name</strong> · <em>Published today</em>
+      </p>
+    </header>
+
+    <nav>
+      <!-- Table of contents using internal links -->
+      <strong>Contents:</strong>
+      <ul>
+        <li><a href="#intro">Introduction</a></li>
+        <li><a href="#main-points">Main Points</a></li>
+        <li><a href="#resources" target="_blank" rel="noopener noreferrer">Resources (external)</a></li>
+      </ul>
+    </nav>
+
+    <section id="intro">
+      <h2>Introduction</h2>
+      <p>
+        Welcome! In this article we'll practice <strong>formatting</strong> text
+        and creating <em>links</em>.
+      </p>
+    </section>
+
+    <section id="main-points">
+      <h2>Main Points</h2>
+      <p>Here are the skills you should be comfortable with after this lesson:</p>
+      <ol>
+        <li>Making text bold, italic, and underlined</li>
+        <li>Creating ordered and unordered lists</li>
+        <li>Linking to other pages and sections</li>
+      </ol>
+      <p>Tip: Avoid using <u>underline</u> for normal emphasis because users may think it's a link.</p>
+    </section>
+
+    <section id="resources">
+      <h2>Resources</h2>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">W3C</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <hr>
+      <p>Exercise: Edit this article and change one list to be unordered; add an internal link to "Main Points".</p>
+    </footer>
+  </article>
+
+</body>
+</html>
